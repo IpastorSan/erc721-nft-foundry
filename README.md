@@ -1,5 +1,7 @@
 # Road to Web3. Week 1. Create and deploy an NFT
 
+Write-up: [Deploy your first NFT contract with Foundry](https://ignaciopastorsanchez.com/blog/deploy-your-first-nft-contract-with-foundry)
+
 ## Intro
 This project is part of the Road to Web3 by the [Alchemy](https://www.alchemy.com/) team.
 
